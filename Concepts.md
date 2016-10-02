@@ -4,7 +4,7 @@
 - A Layout is a collection of blocks in a tree structure.
 - Each layout is a list of instruction on how a page must render what it must render and which Block(s) should kick off the rendering process.
 - So basically all section in the layout are called View.
-- Each View has a  BLOCK which is a php class and a TEMPLATE file which are tied to each other.
+- Each View has a BLOCK which is a php class and a TEMPLATE file which are tied to each other.
 - Blocks are independent components which can have there own data model called within itself.
 - This provides ultimate flexibility and re-usability of design.
 
@@ -22,22 +22,22 @@ Content Blocks are the actual blocks that reside inside the structural blocks to
 
 ![](https://lh5.googleusercontent.com/-CPTKDHG7w3o/VWcEgWyte3I/AAAAAAAAEDQ/sQaLrc1iAg8/w302-h358-no/term-blocks-content.jpg)
 
-The ```root``` block is the parent of all blocks and is of type ```\Layout\Page\Html```.
+The ```root``` block is the parent of all blocks.
 
-```\Layout\Block``` blocks use view files to render content. The view file name are set within setTemplate() with view paths.
+```\Layout\Core\Block``` blocks use view files to render content. The view file name are set within setTemplate() with view paths.
 
-View are just pieces of PHP or Blade files complied in the ```\Layout\Block``` class . Therefore $_this in a view refers to the block.
+View are just pieces of Template files complied in the ```\Layout\Core\Block``` class . Therefore $block in a view refers to the block.
 
 All output blocks are rendered, e.g. by calling ```toHtml()```, which in turn can choose to render their children.
 
-```\Layout\Page\Text``` and ```\Layout\Page\BlockList``` blocks automatically render their content.
+```\Layout\Core\Block\Text``` and ```\Layout\Core\Block\List``` blocks automatically render their content.
 
 There are two events that are fired around block rendering that can be used to modify the block before and after rendering the HTML:
 
 - block.to.html.before
 - block.to.html.after
 
-A child block will only be rendered automatically if it is of ```\Layout\Page\BlockList``` otherwise the getChildHtml method needs to be called.
+A child block will only be rendered automatically if it is of ```\Layout\Core\Block\List``` otherwise the ```getChildHtml``` method needs to be called.
 
 Block instances can be accessed through the layout, e.g. loadLayout()->getLayout().
 
