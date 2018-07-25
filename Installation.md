@@ -37,6 +37,6 @@ For all the dependence only the `interface` is provided, it the responsibility o
 * [\Layout\Core\Contracts\EventsDispatcher](https://github.com/sunel/layout-core/wiki/Events#eventsdispatcher-contract)
 * [\Layout\Core\Contracts\ConfigResolver](https://github.com/sunel/layout-core/wiki/Configuration#configresolver-contract)
 * [\Layout\Core\Contracts\Profiler](https://github.com/sunel/layout-core/wiki/Profiler#profiler-contract)
-* [\Layout\Core\Contracts\Cacheable](https://github.com/sunel/layout-core/wiki/Cacheable)
+* [\Layout\Core\Contracts\Cacheable](https://github.com/sunel/layout-core/wiki/Cacheable#cacheable-contract)
 
 [Configuration →](https://github.com/sunel/layout-core/wiki/Configuration)
