@@ -1,7 +1,6 @@
-```php
-
 ## Cacheable Contract
 
+```php
 interface Cacheable
 {
     /**
