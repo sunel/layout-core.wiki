@@ -34,8 +34,8 @@ $page = new \Layout\Core\PageFactory(
 
 For all the dependence only the `interface` is provided, it the responsibility of the developer to implement it.
 
-* [\Layout\Core\Contracts\EventsDispatcher](https://github.com/sunel/layout-core/wiki/EventsDispatcher)
-* [\Layout\Core\Contracts\ConfigResolver](https://github.com/sunel/layout-core/wiki/ConfigResolver)
+* [\Layout\Core\Contracts\EventsDispatcher](https://github.com/sunel/layout-core/wiki/Events#eventsdispatcher-contract)
+* [\Layout\Core\Contracts\ConfigResolver](https://github.com/sunel/layout-core/wiki/Configuration/_edit#configresolver-contract)
 * [\Layout\Core\Contracts\Profiler](https://github.com/sunel/layout-core/wiki/Profiler)
 * [\Layout\Core\Contracts\Cacheable](https://github.com/sunel/layout-core/wiki/Cacheable)
 
