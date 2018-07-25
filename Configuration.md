@@ -1,3 +1,5 @@
+## ConfigResolver Contract
+
 ```php
 interface ConfigResolver
 {
