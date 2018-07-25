@@ -4,6 +4,8 @@ Framework Agnostic way to build your page in an upgrade-compatible way.
 
 I build this package inspired by magento way of handling layouts, Yes this package is a port of magento layout module.If you are already familiar with Magento Layout then this will a breeze.
 
+This package provides the logic to compile the layout definition and provide the output html based on it.
+
 1. [Installation](https://github.com/sunel/layout-core/wiki/Installation)
 2. [Concepts](https://github.com/sunel/layout-core/wiki/Concepts)
     * [Blocks](https://github.com/sunel/layout-core/wiki/Concepts#blocks)
